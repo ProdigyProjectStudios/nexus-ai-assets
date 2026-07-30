@@ -1,0 +1,2 @@
+- [OpenAI Integration setup](openai-integration.md) — blueprint requires proposeIntegration (not addIntegration); env vars set automatically after user confirms.
+- [Demo-resilient client pages](demo-resilient-pages.md) — all client dashboard pages use demoData.ts; AI agent requires auth but demo login provides valid token.
