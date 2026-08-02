@@ -14,7 +14,7 @@ Agencies often deliver great work behind an opaque process: clients email for st
 
 ## Live Demo
 
-**https://nexus-ai-assets.replit.app**
+**https://nexus-ai.digitalprodigy.dev**
 
 Demo accounts are seeded automatically — use the demo login buttons on the login page to explore the client and admin experiences.
 
