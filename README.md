@@ -1,3 +1,23 @@
+<div align="center">
+
+**CLIENT DELIVERY · AGENCY OPERATIONS · AI SUPPORT**
+
+# NEXUS AI Assets
+
+### A shared view of the work from kickoff to delivery.
+
+[Explore the demo](https://nexus-ai.digitalprodigy.dev) · [Architecture](docs/architecture.md) · [API overview](docs/API_OVERVIEW.md)
+
+</div>
+
+| **CLIENT PORTAL** | **AGENCY COMMAND** | **CONTEXTUAL SUPPORT** |
+| :--- | :--- | :--- |
+| Roadmaps, project updates, payments and files. | A workspace for delivery and client administration. | A support agent receives project context from the server. |
+
+![NEXUS client project dashboard](docs/screenshots/project-dashboard.png)
+
+---
+
 # NEXUS AI Assets
 
 A SaaS client-operations platform for digital agencies and AI-powered service businesses — client portal, project delivery, asset management, and an AI support agent in one system.
